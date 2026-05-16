@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Env
+venv/
+
+# Airflow
+airflow.db
+airflow.cfg
+logs/
+
+# Spark
+spark-warehouse/
+
+# Data
+data/raw/events/*
+data/bronze/events/*
+data/silver/*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Environment
+.env
